@@ -1,2 +1,2 @@
 # .github
-Organisation profile: free tools and paid skill packs
+Organisation profile: open-source AML, investigation and security tools from shoebhakim.com.
